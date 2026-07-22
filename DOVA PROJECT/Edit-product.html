@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DOVA | Edit Product</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <h2>DOVA</h2>
+
+            <ul>
+
+                <li><a href="supplier-dashboard.html">Dashboard</a></li>
+
+                <li><a href="add-product.html">Add Product</a></li>
+
+                <li class="active"><a href="edit-product.html">Edit Product</a></li>
+
+                <li><a href="orders.html">Orders</a></li>
+
+                <li><a href="index.html">Logout</a></li>
+
+            </ul>
+
+        </aside>
+
+        <!-- MAIN -->
+
+        <main class="main-content">
+
+            <h1>Edit Product</h1>
+
+            <p>Update your product information.</p>
+
+            <div class="add-product-form">
+
+                <form>
+
+                    <label>Product Name</label>
+
+                    <input type="text" value="Premium Rice">
+
+                    <label>Category</label>
+
+                    <select>
+
+                        <option selected>Rice</option>
+
+                        <option>Palm Oil</option>
+
+                        <option>Corn</option>
+
+                        <option>Vegetables</option>
+
+                    </select>
+
+                    <label>Price ($)</label>
+
+                    <input type="number" value="12">
+
+                    <label>Available Stock</label>
+
+                    <input type="number" value="120">
+
+                    <label>Country of Origin</label>
+
+                    <input type="text" value="Indonesia">
+
+                    <label>Description</label>
+
+                    <textarea>Premium quality rice harvested from trusted farmers.</textarea>
+
+                    <label>Current Image</label>
+
+                    <img src="assets/image/product1.jpg" class="preview-image">
+
+                    <label>Replace Image</label>
+
+                    <input type="file">
+
+                    <button type="submit" class="update-btn">
+
+                        Update Product
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>

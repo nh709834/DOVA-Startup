@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- BOOSTRAP LINK COL-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- END BOOSTRAP -->
+
+</head>
+
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+
+        <div class="navbar">
+            <div class="icon">
+                <img src="assets/image/icon.jpeg" alt="">
+                <h1>Dova</h1>
+            </div>
+
+            <div class="navbar">
+                <li class="linavbar">Home</li>
+                <li class="linavbar">Product</li>
+                <li class="linavbar">About Us</li>
+                <li class="linavbar">Contact Us</li>
+            </div>
+
+            <div class="navbar">
+                <li class="linavbar">Login</li>
+                <li class="linavbar">Register</li>
+            </div>
+        </div>
+    </nav>
+    <!-- NAVBAR END -->
+
+    <!-- HERO SECTION -->
+    <section>
+
+        <div class="herosection">
+
+            <div class="hero-text">
+
+                <h1>Grow Agriculture</h1>
+
+                <h3>Directly From Verified Suppliers</h3>
+
+                <p>
+                    Buy fresh agricultural products from trusted
+                    farmers and suppliers.
+                </p>
+
+                <div class="btn">
+                    <button>Shop Now</button>
+                    <button>Become a Supplier</button>
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <img src="assets/image/farmer.jpg">
+            </div>
+
+        </div>
+
+    </section>
+    <!-- HERO END -->
+
+    <!-- HOW IT WORKS -->
+    <section>
+        <div class="container text-center">
+            <div class="row align-items-center">
+                <h1>How Dova Works</h1>
+                <h3><i>Connecting farmers ad buyers through a simple, trusted, and
+                        efficient process.</i>
+                </h3>
+                <div class="col">
+                    <h3>Browse Products</h3>
+                    <p>Explore a wide variety of fresh agricultural
+                        products from verified farmers and trusted suppliers.
+                    </p>
+                </div>
+
+                <div class="col">
+                    <h3>Place Your Order</h3>
+                    <p>Select your preffered products, add them to
+                        your carts, and complete your order in just a
+                        few simple steps.</p>
+                </div>
+
+                <div class="col">
+                    <h3>Receive Fresh Delivery</h3>
+                    <p>Sit back and receive fresh, high-quality
+                        products delivered directly to you location.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- HOW IT WORKS END -->
+
+    <!-- FEATURED PRODUCT -->
+    <section>
+        <div>
+            <h1>Featured Product</h1>
+            <p>Discovered our fresh product from
+                verified suppliers.</p>
+            <div class="card" style="width: 18rem;">
+                <img src="assets/image/product1.jpg" class="card-img-top" alt="...">
+
+                <div class="card-body">
+                    <h5 class="card-title">Premium Rice</h5>
+                    <p class="card-text">Premium-quality rice harvest from trusted
+                        farmers, ensurng freshness, purity, and 
+                        excellent taste.</p>
+                    <a href="#" class="btn btn-primary">View Details --></a>
+                </div>
+            </div>
+
+            <div class="card" style="width: 18rem;">
+                <img src="assets/image/product2.jpg" class="card-img-top" alt="...">
+
+                <div class="card-body">
+                    <h5 class="card-title">Premium Rice</h5>
+                    <p class="card-text">Premium-quality rice harvest from trusted
+                        farmers, ensurng freshness, purity, and 
+                        excellent taste.</p>
+                    <a href="#" class="btn btn-primary">View Details --></a>
+                </div>
+            </div>
+
+            <div class="card" style="width: 18rem;">
+                <img src="assets/image/product3.jpg" class="card-img-top" alt="...">
+
+                <div class="card-body">
+                    <h5 class="card-title">Premium Rice</h5>
+                    <p class="card-text">Premium-quality rice harvest from trusted
+                        farmers, ensurng freshness, purity, and 
+                        excellent taste.</p>
+                    <a href="#" class="btn btn-primary">View Details --></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- FEATURED END -->
+
+    <!-- SUPPLIER -->
+    <section>
+        <div class="supplier">
+            <h1>Become a Dova Supplier</h1>
+            <p>Join our growing network of veriffied farmers 
+                and connect your products directly width buyers
+                through a trusted marketplace.</p>
+            <img src="assets/image/supplier.jpg" alt="">
+            <button>Become a Supplier</button>
+        </div>
+    </section>
+    <!-- SUPPLIER END -->
+
+    <!-- TRUST SECTION -->
+    <section>
+        <div>
+            <h1>Why Choose Dova?</h1>
+            <p>Trusted by Farmers. Chosen by Buyers.</p>
+            <p>We build trust through verified suppliers, 
+                transparent sourcing, and reliable delivery to ensure every 
+                transaction is safe and dependable.</p>
+        </div>
+
+        <div class="card" style="width: 18rem;">
+            <h3>Verified Suppliers</h3>
+            <img src="..." class="card-img-top" alt="...">
+            <div class="card-body">
+              <p class="card-text">Description</p>
+              <p class="card-text">Every supplier is carefully verified to ensure
+                  authenticity and product reliability. 
+              </p>
+            </div>
+        </div>
+
+        <div class="card" style="width: 18rem;">
+            <h3>Quality Products</h3>
+            <img src="..." class="card-img-top" alt="...">
+            <div class="card-body">
+              <p class="card-text">Description</p>
+              <p class="card-text">We connect buyers with fresh, high-quality
+                  agricultural products from trusted farmers.
+              </p>
+            </div>
+        </div>
+
+        <div class="card" style="width: 18rem;">
+            <h3>Reliable Delivery</h3>
+            <img src="..." class="card-img-top" alt="...">
+            <div class="card-body">
+              <p class="card-text">Description</p>
+              <p class="card-text">Eficient logistics ensure products arrive
+                  safely and on time.  
+              </p>
+            </div>
+        </div>
+
+        <div class="card" style="width: 18rem;">
+            <h3>Transparent Marketplace</h3>
+            <img src="..." class="card-img-top" alt="...">
+            <div class="card-body">
+              <p class="card-text">Description</p>
+              <p class="card-text">Bulding direct and transparent relationships
+                  between farmers and buyers. 
+              </p>
+            </div>
+        </div>
+
+    </section>
+    <!-- TRUST SEC END -->
+
+    <!-- FOOTER -->
+    <section>
+        <div>
+            <img src="assets/image/icon.jpeg" alt="">
+            <p>Connecting verified farmers and buyers
+                through a trusted agricultural marketplace.</p>
+
+            <p>Quick Links</p>
+
+            <p>Home</p>
+            <p>Products</p>
+            <p>Aout Us</p>
+            <p>Contact Us</p>
+
+            <p>Contacts</p>
+
+            <p>supportdova.com@</p>
+            <p>+62 xxx xxx xxx</p>
+            <p>Nigeria</p>
+
+            <p>Follow Us</p>
+
+            <p>Instagram</p>
+            <p>Linkedln</p>
+            <p>Facebook</p>
+
+            <p>2026 DOVA. All Rights Reserved.</p>
+
+        </div>
+    </section>
+    <!-- FOOTER END -->
+</body>
+
+
+<script src="script.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+</html>
